@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css">
+  <style>
+    body {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    background: linear-gradient(to right, #8ba09c, #0c6b45)
+}
+
+.card{
+    margin-bottom:20px;
+    border:none;
+}
+
+.box {
+    width: 500px;
+    padding: 40px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    background: #191919;
+    ;
+    text-align: center;
+    transition: 0.25s;
+    margin-top: 100px
+}
+
+.box input[type="text"],
+.box input[type="password"] {
+    border: 0;
+    background: none;
+    display: block;
+    margin: 20px auto;
+    text-align: center;
+    border: 2px solid #939ca2;
+    padding: 10px 10px;
+    width: 250px;
+    outline: none;
+    color: white;
+    border-radius: 24px;
+    transition: 0.25s
+}
+
+.box h1 {
+    color: white;
+    text-transform: uppercase;
+    font-weight: 500
+}
+
+.box input[type="text"]:focus,
+.box input[type="password"]:focus {
+    width: 300px;
+    border-color: #0d6431
+}
+
+.box input[type="submit"] {
+    border: 0;
+    background: none;
+    display: block;
+    margin: 20px auto;
+    text-align: center;
+    border: 2px solid #146f51;
+    padding: 14px 40px;
+    outline: none;
+    color: white;
+    border-radius: 24px;
+    transition: 0.25s;
+    cursor: pointer
+}
+.buttons{
+    border: 0;
+    background: none;
+    display: block;
+    margin: 20px auto;
+    text-align: center;
+    border: 2px solid #146f51;
+    padding: 14px 40px;
+    outline: none;
+    color: white;
+    border-radius: 24px;
+    transition: 0.25s;
+    cursor: pointer
+}
+.buttons:hover{
+    background: #0a6530
+}
+
+.box input[type="submit"]:hover {
+    background: #0a6530
+}
+
+.forgot {
+    text-decoration: underline
+}
+
+
+
+
+
+  </style>
+</head>
+<body>
+  <div class="container"> 
+    <div class="row"> 
+      <div class="col-md-6">
+         <div class="card"> 
+
+          <form action=" " method="POST" class="box"> {% csrf_token %}
+            <h1>Login</h1> <p class="text-muted"> Please enter your username and password!</p>
+             <input type="text" name="username" placeholder="enter username (registration name)" > 
+             <input type="password" name="password" placeholder="Enter Password" > 
+             <input type="submit" value="Login">
+             
+             
+
+             <p class="text-muted">Don't have an account?</p>
+            
+             <button class="buttons" ><a href="/farmregister/" style="color:whitesmoke">Farmer</a></button>
+             <button class="buttons" ><a href="/consregister/" style="color:whitesmoke">Consumer</a></button>
+             
+              
+          </form>
+        </div>
+      </div> 
+    </div>
+
+  </div>
+
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+  
+</body>
+</html>
